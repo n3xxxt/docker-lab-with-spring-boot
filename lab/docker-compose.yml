@@ -15,7 +15,7 @@ services:
       - app-network
 
   app:
-    build: ..
+    build: .
     container_name: spring-boot-app
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/weapon_tracking_lab
